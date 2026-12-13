@@ -1,14 +1,22 @@
-# Java Learning
+Java Learning Journey ☕
 
-Hi, I'm Ayush!
+Hi! I'm Ayush, a BTech CSE (AI/ML) student.
 
-I'm learning Java programming for software development and placements.
+I'm learning Java programming step by step.
 
-## My Goals
-- Learn Java Basics
-- Master OOP Concepts
-- Practice DSA
-- Build Java Projects
+What I'm Learning
 
-## Progress
-Currently learning Java.
+- Java Basics
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Object-Oriented Programming (OOP)
+- Problem Solving
+
+My Goal
+
+To improve my coding skills and prepare for software development internships and placements.
+
+Progress
+
+Learning every day and improving step by step! 🚀
