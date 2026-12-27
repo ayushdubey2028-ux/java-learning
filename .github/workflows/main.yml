@@ -2,14 +2,15 @@ name: Java CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - main
   pull_request:
-    branches: [ "main" ]
+    branches:
+      - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -17,8 +18,11 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-          distribution: temurin
-          - name: Compile Java files
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Compile Java files
+        shell: bash
         run: |
           mkdir -p out
-          find . -name "*.java" -not -path "./.git/*" -not -path "./.idea/*" -print0 | xargs -0 javac -d out
+          find src -name '*.java' -print0 | xargs -0 javac -d out
