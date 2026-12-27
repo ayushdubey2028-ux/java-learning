@@ -24,4 +24,4 @@ jobs:
         run: |
           find . -name "*.java" -print
           mkdir -p out
-          javac -d out $(find . -name "*.java")
+          find . -name "*.java" -print0 | xargs -0 javac -d out
